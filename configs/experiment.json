@@ -1,0 +1,14 @@
+{
+  "experiment_id": "dcgan64-celeba",
+  "experiment_description": "Nine-epoch 64x64 DCGAN training run on CelebA",
+  "parent_experiment": null,
+  "dataset_reference": "jessicali9530/celeba-dataset",
+  "dataset_manifest_sha256": "6a3d9121c836e9c6d4e1a73c4208c4cb2338e1fddcafadb4b1bd157395abeeac",
+  "training_subset_sha256": "54a3e5bc05f246d6f1f5a363bce07d9dd71ce2576fd0c5ede1d00f48ddd0b279",
+  "training_images": 30720,
+  "target_epochs": 9,
+  "world_size": 2,
+  "evaluation_epochs": [4, 6, 7, 8, 9],
+  "evaluation_protocol": "celeba-val5000-torch-fidelity-inception2048-v1",
+  "selection_policy": ["fid", "kid_mean", "epoch"]
+}

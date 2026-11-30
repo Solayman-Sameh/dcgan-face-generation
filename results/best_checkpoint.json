@@ -1,0 +1,19 @@
+{
+  "epoch": 8,
+  "selection_rule": [
+    "fid",
+    "kid_mean",
+    "epoch"
+  ],
+  "selection_reason": "Minimum measured FID among the planned E2 epochs; ties use KID then epoch.",
+  "run_id": "E2-lower-discriminator-lr",
+  "global_step": 1920,
+  "sha256": "2e847b713c47265c6ed7cdd8d729b7183ec9503f360e0e1a6bc0828214282560",
+  "fid": 159.51187133789062,
+  "kid_mean": 0.1724284291267395,
+  "kid_std": 0.0017748413374647498,
+  "seconds": 25.7,
+  "training_checkpoint_sha256": "349b1df3bf60770a58de61a1ffef4c58a3177a0754e7fde7cf9fbd3f3ceb90b1",
+  "generator": "generator_best_fid.pt",
+  "training_checkpoint": "checkpoint_epoch_0008.pt"
+}

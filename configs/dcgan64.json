@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "latent_dim": 100,
+  "width": 64,
+  "global_batch": 128,
+  "lr_g": 0.0002,
+  "lr_d": 0.0001,
+  "betas": [
+    0.5,
+    0.999
+  ],
+  "workers_per_gpu": 2,
+  "mixed_precision": true,
+  "fixed_count": 64,
+  "sample_interval": 1
+}

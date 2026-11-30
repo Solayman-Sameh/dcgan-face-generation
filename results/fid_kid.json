@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "protocol_id": "celeba-val5000-torch-fidelity-inception2048-e1-v1",
+  "real_partition": "official CelebA validation",
+  "real_seed": 20261119,
+  "fake_seed": 20261120,
+  "reference_sha256": "b0677c9b221c620f80f2f6c516ec4531bc8066cd542b89de1bbf993dae046b83",
+  "real_count": 5000,
+  "fake_count_per_model": 5000,
+  "batch": 64,
+  "feature": "torch-fidelity Inception v3, 2048 features",
+  "feature_antialias": true,
+  "feature_weights_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2",
+  "input": "RGB uint8, 64x64, same [-1,1] rounding for real and fake. TorchMetrics Inception resizing.",
+  "kid_subsets": 50,
+  "kid_subset_size": 1000,
+  "kid_subset_seed": 20261121,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "torchmetrics": "1.8.2",
+  "torch_fidelity": "0.3.0",
+  "pillow": "13.0.0",
+  "numpy": "2.1.3",
+  "cuda": "13.0",
+  "dataset_manifest_sha256": "6a3d9121c836e9c6d4e1a73c4208c4cb2338e1fddcafadb4b1bd157395abeeac",
+  "real_preparation_seconds": 47.68,
+  "checkpoints": {
+    "4": {
+      "run_id": "E2-lower-discriminator-lr",
+      "global_step": 960,
+      "sha256": "d3956d89441dc61e0b8d08173e6e55983b57d0afc6eddfa7aa98af5b2190ac04",
+      "fid": 309.1914367675781,
+      "kid_mean": 0.3650432527065277,
+      "kid_std": 0.003697893815115094,
+      "seconds": 27.43,
+      "training_checkpoint_sha256": "2b10d5dd45d3d5ab34e8649ee3c99923bec6746e1f9776671a6444c5bc84071f"
+    },
+    "6": {
+      "run_id": "E2-lower-discriminator-lr",
+      "global_step": 1440,
+      "sha256": "8801684413d2b5874a33dc38fa57bc1fede5efce3a3723eb2b0ccab82a3a82e2",
+      "fid": 218.82579040527344,
+      "kid_mean": 0.24408404529094696,
+      "kid_std": 0.003087263321503997,
+      "seconds": 25.9,
+      "training_checkpoint_sha256": "5aaea07dda7f047b5f7ef5b693dce6b9332d9919a29402e6eaf27bab163d8658"
+    },
+    "7": {
+      "run_id": "E2-lower-discriminator-lr",
+      "global_step": 1680,
+      "sha256": "58fda9141c12992496f773cf4fc800cb3300877cbe03c624456c1b95ccca35c1",
+      "fid": 187.88314819335938,
+      "kid_mean": 0.20142889022827148,
+      "kid_std": 0.0025254576466977596,
+      "seconds": 25.44,
+      "training_checkpoint_sha256": "3c57c03dff85b14810ac99b1413b06faff9beb6ecacab026c1aafc7776138930"
+    },
+    "8": {
+      "run_id": "E2-lower-discriminator-lr",
+      "global_step": 1920,
+      "sha256": "2e847b713c47265c6ed7cdd8d729b7183ec9503f360e0e1a6bc0828214282560",
+      "fid": 159.51187133789062,
+      "kid_mean": 0.1724284291267395,
+      "kid_std": 0.0017748413374647498,
+      "seconds": 25.7,
+      "training_checkpoint_sha256": "349b1df3bf60770a58de61a1ffef4c58a3177a0754e7fde7cf9fbd3f3ceb90b1"
+    },
+    "9": {
+      "run_id": "E2-lower-discriminator-lr",
+      "global_step": 2160,
+      "sha256": "3fcbef7ffea93f9b08be02055e0474a45b71ad7ae6651b926c040f636d2b8adc",
+      "fid": 164.4019012451172,
+      "kid_mean": 0.18408532440662384,
+      "kid_std": 0.00281606731005013,
+      "seconds": 25.64,
+      "training_checkpoint_sha256": "cde46aecfb610ea7e25b54291ef3931ae85a66a697407357f4bf24c972f07d6d"
+    }
+  },
+  "elapsed_seconds": 177.78,
+  "evaluation_source_sha256": {
+    "dcgan/evaluate.py": "49cb133ab290e8bb96622e42ca9df19074bb8cc109cce470c202a1e8f51a4535",
+    "dcgan/quantitative.py": "ab9d970df5ccfee98f2b4b0ffa03ddc9d38cb70640590b9a1fcdb37e4deba5b2",
+    "dcgan/data.py": "31ad7aad54c51878603e2c8f452fa8f30037761e8fcaf326defcbecc515d4aab",
+    "dcgan/generate.py": "d760a361907f58310f7e76a3674e2fa9f239f11378c410f95de138d07d1379c6",
+    "dcgan/models.py": "1dbdc16b83a32ccb4510a99c6774bcbfd2624ee425ebb107fd12d59433104b73"
+  }
+}
